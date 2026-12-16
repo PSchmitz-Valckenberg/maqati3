@@ -237,5 +237,36 @@
     "finished": {
       "title": "Fertig ({count})"
     }
+  },
+  "privacy": {
+    "title": "Datenschutz",
+    "link": "Datenschutz",
+    "intro": "Diese Seite betreibt das Projekt Maqati3, ein Archiv aufgezeichneter Antworten von Gelehrten. Hier steht, was über dich gespeichert wird und warum.",
+    "upload": {
+      "title": "Wenn du eine Aufnahme schickst",
+      "text": "Wir speichern die Datei, ihren Dateinamen, den Zeitpunkt und den Namen, den du als Absender eingibst. Wir vergleichen den Ton mit vorhandenen Aufnahmen, um Doppelte zu finden. Ein falscher Upload-Schlüssel wird für einige Minuten bei deiner IP-Adresse gezählt, damit niemand raten kann; diese Zählung liegt nur im Arbeitsspeicher."
+    },
+    "admin": {
+      "title": "Wenn du dich als Prüfer anmeldest",
+      "text": "Die Anmeldung läuft über Google. Von Google erhalten wir deine E-Mail-Adresse und deinen Namen. Hinein kommen nur Adressen auf unserer eigenen Liste. Wir speichern deine Adresse (und den Namen, falls vorhanden) und ein Protokoll deiner Aktionen: was du geändert hast, wann, und den Text davor und danach. Dieses Protokoll lässt sich nicht ändern oder löschen; so lässt sich eine falsche Änderung nachvollziehen."
+    },
+    "processors": {
+      "title": "Wer sonst Daten erhält",
+      "text": "Der Server ist bei Hetzner in Deutschland gemietet. Für das Transkript wird der Ton einer Aufnahme an Soniox geschickt und dort danach gelöscht. Für Entwürfe der Übersetzungen und Beschreibungen wird der Text eines Transkripts an Anthropic geschickt. Google übernimmt die Anmeldung. Diese Anbieter können Daten außerhalb der Europäischen Union verarbeiten. Wir verkaufen nichts, zeigen keine Werbung und nutzen kein Tracking und keine Analyse."
+    },
+    "cookies": {
+      "title": "Cookies",
+      "text": "Ein Cookie, nur für angemeldete Prüfer, hält dich bis zu sieben Tage angemeldet. Für Besucher setzen wir sonst nur eines, das die gewählte Sprache merkt."
+    },
+    "retention": {
+      "title": "Wie lange wir es behalten",
+      "text": "Ein Upload, den du oder ein Prüfer verwirft, wird gelöscht. Eine ins Archiv aufgenommene Aufnahme bleibt, solange das Archiv besteht. Das Protokoll bleibt ebenso lange."
+    },
+    "rights": {
+      "title": "Deine Rechte",
+      "text": "Du kannst fragen, was über dich gespeichert ist, und Berichtigung oder Löschung verlangen. Melde dich über den Link unten; schreib nichts Privates in eine öffentliche Nachricht, wir vereinbaren einen privaten Weg."
+    },
+    "contact": "Projekt kontaktieren",
+    "updated": "Stand: 16. Dezember 2026"
   }
 }

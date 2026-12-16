@@ -237,5 +237,36 @@
     "finished": {
       "title": "Finished ({count})"
     }
+  },
+  "privacy": {
+    "title": "Privacy",
+    "link": "Privacy",
+    "intro": "This site is run by the Maqati3 project, an archive of recorded answers of scholars. This page says what is stored about you and why.",
+    "upload": {
+      "title": "If you send a recording",
+      "text": "We store the file, its file name, the time, and the name you type in as the sender. We compare the sound with recordings we already have, to find duplicates. A wrong upload key is counted against your IP address for a few minutes, to stop guessing; that count is kept in memory only."
+    },
+    "admin": {
+      "title": "If you sign in as a reviewer",
+      "text": "Sign-in is by Google. From Google we receive your e-mail address and your name. Only addresses on our own list get in. We store your address (and name, if set) and a log of what you did: what you changed, when, and the text before and after. That log cannot be edited or deleted; it is how a wrong change can be traced."
+    },
+    "processors": {
+      "title": "Who else receives data",
+      "text": "The server is rented from Hetzner in Germany. To write a transcript, the sound of a recording is sent to Soniox and deleted there afterwards. To draft translations and descriptions, the text of a transcript is sent to Anthropic. Google handles the sign-in. These providers may process data outside the European Union. We sell nothing, show no advertising and use no tracking or analytics."
+    },
+    "cookies": {
+      "title": "Cookies",
+      "text": "One cookie, only for signed-in reviewers, keeps you signed in for up to seven days. There are no other cookies of ours for visitors, apart from one that remembers the chosen language."
+    },
+    "retention": {
+      "title": "How long we keep it",
+      "text": "An upload you or a reviewer discards is deleted. A recording that is taken into the archive is kept as long as the archive exists. The action log is kept for the same time."
+    },
+    "rights": {
+      "title": "Your rights",
+      "text": "You may ask what is stored about you, and ask for it to be corrected or removed. Contact us through the link below; do not put private details in a public message, we will arrange a private way."
+    },
+    "contact": "Contact the project",
+    "updated": "Last updated: 16 December 2026"
   }
 }

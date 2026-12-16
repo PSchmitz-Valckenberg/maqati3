@@ -54,6 +54,13 @@ The design documents in `docs/` now exist in English for `PIPELINE`, `BETRIEB`, 
 `ARCHITECTURE.md`, `SETUP-GOOGLE.md` (already English) and `SHAMELA-ANALYSE.md` are not
 translated.
 
+**The privacy page** (`/{locale}/privacy`, 2026-12-16) exists because Google requires its link
+before the sign-in app can be published. Every statement on it describes what the code does
+(what is stored of an uploader and of a reviewer; Hetzner, Soniox, Anthropic, Google; the
+cookie; deletion): **when the code changes what is stored or who receives it, that page changes
+in the same commit.** Contact is the repository's issues, no private address is published. The
+imprint and a legal check of the text are still open (#35).
+
 ## The Constraint Everything Else Bends Around
 
 A fatwa attributed to the wrong scholar, translated with a flipped nuance, or quoted out
