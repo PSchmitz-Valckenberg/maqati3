@@ -18,6 +18,7 @@ export default async function AdminPage({ params }: { params: Promise<{ locale: 
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations('admin');
+  const tg = await getTranslations('guide');
 
   return (
     <main className="mx-auto max-w-4xl space-y-6 px-4 py-10">
@@ -25,6 +26,13 @@ export default async function AdminPage({ params }: { params: Promise<{ locale: 
         <div className="space-y-2">
           <h1 className="text-3xl font-semibold">{t('title')}</h1>
           <p className="text-neutral-600 dark:text-neutral-400">{t('intro')}</p>
+          <p className="text-sm">
+            {/* A plain file in public/, not a page of the app: next/link would route it. */}
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+            <a className="underline" href="/guide/index.html">
+              {tg('link')}
+            </a>
+          </p>
         </div>
         <div className="self-start sm:self-auto">
           <LanguageSwitcher currentLocale={locale} />
