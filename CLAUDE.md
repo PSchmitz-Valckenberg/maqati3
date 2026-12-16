@@ -28,8 +28,9 @@ an admin. **The admin dashboard is built** (`/{locale}/admin`): Google sign-in w
 allowlist, a list of every kept upload with a player, *register* (choose the scholar → a draft
 entry, `not_sure`) and *discard*, every action logged. **It is live on the server** (2026-11-23):
 a real Google sign-in works, and an address that is not on the list is refused (`docs/BETRIEB.md`,
-"Der Admin-Bereich"). The OAuth consent screen is still in *Testing*, so only listed test users
-can sign in. **Transcription on demand
+"Der Admin-Bereich"). The OAuth app is *In production* at Google (2026-12-16), so any Google account
+reaches the sign-in and **the admin list alone decides who gets in**: a new admin is one
+`admin add`, nothing to enter at Google. **Transcription on demand
 is built** (2026-10-31): a *Transcribe* button on a registered entry queues one job, a second
 process (`python -m maqati3 worker`, its own container in `deploy/compose.yml`) runs it through
 Soniox and stores the draft. **Draft translations are built too** (2026-11-01): once an entry has
