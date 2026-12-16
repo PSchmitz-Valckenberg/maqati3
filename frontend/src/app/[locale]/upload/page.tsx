@@ -29,7 +29,7 @@ export default async function UploadPage({ params }: { params: Promise<{ locale:
           <p className="text-sm">
             {/* A plain file in public/, not a page of the app: next/link would route it. */}
             {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
-            <a className="underline" href="/guide/index.html">
+            <a className="underline" href={`/guide/${locale}.html`}>
               {tg('link')}
             </a>
           </p>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Reviewer guide</title>
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0d1512);--ink:light-dark(#161a18,#e9efec);--soft:light-dark(#55605b,#a7b4ae);
+  --green:light-dark(#047857,#34d399);--deep:light-dark(#064e3b,#06261d);--pale:light-dark(#ecfdf5,#10241d);
+  --line:light-dark(#d7e0dc,#26352f);--warn:light-dark(#fff7e6,#2a2112);--warnline:light-dark(#e8b44c,#8a6a24)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Geeza Pro","Noto Sans Arabic",sans-serif;overflow-x:clip}
+a{color:var(--green)}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1100px;margin-inline:auto}
+header.band{background:var(--deep);color:#f0faf6;padding-bottom:0}
+header h1{font-size:clamp(34px,5vw,50px);line-height:1.05;margin:0 0 14px;font-weight:700}
+header p{max-width:62ch;margin:0 0 10px;color:#cfe9df}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,48px);align-items:end}
+.hero img{display:block;width:100%;height:auto;border-radius:10px 10px 0 0;box-shadow:0 -6px 30px rgba(0,0,0,.35)}
+.jobs{display:grid;gap:12px;margin:22px 0 28px}
+.job{background:rgba(255,255,255,.08);border-radius:10px;padding:14px 16px}
+.job b{display:block;color:#fff;font-size:18px}
+.job span{color:#cfe9df;font-size:15px}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px)}
+nav.toc a{flex:none;text-decoration:none;color:var(--ink);font-size:15px;padding:8px 12px;border-radius:999px;background:var(--pale)}
+nav.toc a:focus-visible{outline:2px solid var(--green)}
+section{border-bottom:1px solid var(--line)}
+h2{font-size:clamp(28px,3.6vw,38px);line-height:1.1;margin:0 0 8px}
+h3{font-size:21px;margin:34px 0 6px}
+.lead{color:var(--soft);max-width:66ch;margin:0 0 8px}
+ol.steps{list-style:none;padding:0;margin:20px 0 0;counter-reset:s;display:grid;gap:26px}
+ol.steps>li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 14px}
+ol.steps>li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--green);color:var(--bg);font-weight:700;display:grid;place-items:center;grid-row:span 3}
+ol.steps p{margin:4px 0 0;max-width:66ch}
+figure{margin:12px 0 0}
+figure img{display:block;width:100%;max-width:820px;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+figure.tall img{max-width:480px}
+figcaption{font-size:14px;color:var(--soft);margin-top:6px;max-width:820px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 6px}
+.flow span{background:var(--pale);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-weight:600;font-size:15px}
+.flow span.on{background:var(--green);color:var(--bg);border-color:var(--green)}
+.flow i{font-style:normal;color:var(--soft)}
+.note{background:var(--warn);border:1px solid var(--warnline);border-radius:10px;padding:14px 16px;margin:20px 0 0;max-width:820px}
+.note b{display:block}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:18px}
+.rule{border:1px solid var(--line);border-radius:10px;padding:16px}
+.rule b{display:block;font-size:18px;margin-bottom:4px}
+.rule p{margin:0;color:var(--soft);font-size:16px}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin:14px 0 0;max-width:820px}
+.roles div{border-inline-start:4px solid var(--line);padding:4px 12px}
+.roles div.main{border-color:var(--green)}
+.roles b{display:block}
+.roles span{color:var(--soft);font-size:15px}
+kbd{font:600 15px system-ui,sans-serif;background:var(--pale);border:1px solid var(--line);border-radius:6px;padding:1px 7px;white-space:nowrap}
+footer{color:var(--soft);font-size:15px}
+footer p{margin:6px 0}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero img{max-width:520px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.langs{margin:0 0 18px;font-size:15px}
+.langs a{color:#cfe9df;text-decoration:none;padding:4px 2px}
+.langs a[aria-current]{color:#fff;font-weight:700;text-decoration:underline}
+.more{margin-top:18px}
+[dir=rtl] body{font-size:18px}
+[dir=rtl] h1,[dir=rtl] h2{line-height:1.3}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <p class="langs"><a href="en.html" aria-current="page" lang="en">English</a> · <a href="de.html" lang="de">Deutsch</a> · <a href="ar.html" lang="ar">العربية</a></p>
+    <div class="hero">
+      <div>
+        <h1>How to help with the archive</h1>
+        <p>We collect recorded answers of our scholars. Every clip gets an Arabic transcript with each line tied to the second it was said, and an English and a German translation beside it. A machine writes the first draft; a person checks every line.</p>
+        <div class="jobs">
+          <div class="job"><b>Everyone: send clips</b><span>Only the private upload link. No account.</span></div>
+          <div class="job"><b>Reviewers: check the text</b><span>Only if your Arabic is good enough to follow the scholar. Needs a Gmail address that the admin has added.</span></div>
+        </div>
+      </div>
+      <img src="img/en/c-rev-top.jpg" width="1400" height="1260" alt="The review page: the video at the top, then one bar per language with its state and buttons.">
+    </div>
+  </div>
+</header>
+<nav class="toc"><div class="wrap"><a href="#send">Send clips</a><a href="#signin">Sign in</a><a href="#register">Register and transcribe</a><a href="#arabic">Check the Arabic</a><a href="#translations">Translations</a><a href="#about">Title and keywords</a><a href="#rules">Rules</a><a href="#help">If something goes wrong</a></div></nav>
+<main>
+<section id="send" class="band"><div class="wrap"><h2>Send clips</h2><p class="lead">For everyone. You need the private upload link from the admin, nothing else. Please do not share the link outside our group.</p><ol class="steps"><li><b>Open the upload link and fill in <b>Your name</b></b><p>So we know who sent the files. The page remembers it next time.</p><figure class="tall"><img src="img/en/01-upload-empty.jpg" width="1400" height="1260" loading="lazy" alt="The upload page with the name filled in and the button to choose files."></figure></li><li><b>Press <kbd>Choose videos or audio</kbd></b><p>Up to 20 files at once, from your phone’s gallery or WhatsApp. Only clips from official sources. For now, a few short clips at a time, not long lectures.</p></li><li><b>Wait until every file is checked</b><p>Each file is compared with what is already in the archive. <b>New — will be sent</b> means it will be sent. If a file says <b>Possibly already in the archive — please check</b>, listen to the recording it was matched with and press <kbd>Same recording — don’t send</kbd> or <kbd>Different recording — send it</kbd>.</p><figure class="tall"><img src="img/en/02-upload-checked.jpg" width="932" height="1400" loading="lazy" alt="Three checked files: two new, one to check, with a player and the two buttons."></figure></li><li><b>Press <kbd>Send</kbd></b><p>When it says the files were sent, you are done. Jazākallāhu khayran.</p><figure class="tall"><img src="img/en/04-upload-done.jpg" width="1400" height="1260" loading="lazy" alt="All files sent, with a thank-you message."></figure></li></ol></div></section>
+<section id="signin" class="band"><div class="wrap"><h2>Sign in as a reviewer</h2><p class="lead">Send your Gmail address to the admin and say which languages you can check: Arabic, English, German. You get in only after you have been added.</p><ol class="steps"><li><b>Open <a href="https://duraralulama.com/en/admin">duraralulama.com/en/admin</a> and press <kbd>Sign in with Google</kbd></b><p>Choose your Google account. If it says you are not allowed in, your address is not on the list yet, or you chose another Google account.</p></li><li><b>The dashboard</b><p>At the top, <b>Waiting for a decision ( )</b>: clips that were sent. Below, <b>Registered ( )</b>: clips being worked on. At the bottom, <b>Finished ( )</b> and the <b>Action log</b>, which records who did what.</p></li></ol></div></section>
+<section id="register" class="band"><div class="wrap"><h2>Register and transcribe</h2><p class="lead">This decides which clips are worth the review time. Watch the clip first.</p><ol class="steps"><li><b>Choose the scholar and press <kbd>Register</kbd></b><p>If the scholar is missing, choose <b>Add a scholar…</b> in the list. If you cannot tell who is speaking, leave the clip where it is. If the clip is not suitable, press <kbd>Discard</kbd>.</p><figure><img src="img/en/11-dash-register.jpg" width="1221" height="1400" loading="lazy" alt="A waiting clip with its player, the scholar chosen, and the buttons to register or discard."></figure></li><li><b>Press <kbd>Transcribe</kbd></b><p>A machine writes the Arabic. It takes about a minute for a short clip, and the page updates by itself.</p><figure><img src="img/en/c-dash-transcribe.jpg" width="1400" height="398" loading="lazy" alt="A registered clip with the transcribe button, then while it is being transcribed."></figure><figure><img src="img/en/c-dash-running.jpg" width="1400" height="333" loading="lazy" alt="A registered clip with the transcribe button, then while it is being transcribed."></figure></li><li><b>Press <kbd>Review</kbd></b><p>When the Arabic is ready, this opens the review page.</p><figure><img src="img/en/c-dash-ready.jpg" width="1400" height="458" loading="lazy" alt="The clip says the Arabic draft is ready, with the review button."></figure></li></ol></div></section>
+<section id="arabic" class="band"><div class="wrap"><h2>Check the Arabic</h2><p class="lead">The most important step. The translations are made from the Arabic, so they wait until a person has approved it. Each language moves through the same states:</p>
+<div class="flow" aria-label="The states of a language"><span>Draft ready</span><i aria-hidden="true">→</i><span>In progress</span><i aria-hidden="true">→</i><span>Waiting for a check</span><i aria-hidden="true">→</i><span class="on">Approved</span></div>
+<ol class="steps"><li><b>Press <kbd>Take it</kbd></b><p>Your name is now on the language, so nobody else works on it at the same time. Clicking straight into a line does the same.</p><figure><img src="img/en/c-rev-ar-draft.jpg" width="1400" height="334" loading="lazy" alt="The Arabic bar with the take button."></figure></li><li><b>Listen and correct, line by line</b><p>Press ▶ on a line to play from there. Fix the words and add punctuation where it helps. When you click outside the box, it is saved and says <b>Saved</b>.<br>For each line, choose <b>Who is speaking</b>. Leave <b>The second is confirmed</b> unticked for now.</p><figure><img src="img/en/c-rev-ar-mine-row.jpg" width="1400" height="615" loading="lazy" alt="Two lines in edit boxes; the first is marked as the scholar himself."></figure></li><li><b>Press <kbd>Hand on for checking</kbd></b><p>When every line is right.</p><figure><img src="img/en/c-rev-ar-mine-bar.jpg" width="1400" height="334" loading="lazy" alt="The Arabic bar while you work on it, with the hand-on button."></figure></li><li><b>Press <kbd>Approve</kbd>, or <kbd>Send back</kbd></b><p>Approve only when you are sure. If something is still wrong, send it back and it can be taken again.</p><figure><img src="img/en/c-rev-ar-check.jpg" width="1400" height="337" loading="lazy" alt="The Arabic bar waiting for a check, with approve and send back."></figure></li></ol>
+<div class="roles"><div class="main"><b>The scholar himself</b><span>His own words. Only these can ever be quoted.</span></div><div class=""><b>The questioner</b><span>The person asking.</span></div><div class=""><b>Quoting someone else</b><span>He reports another view, for example one he then rejects.</span></div><div class=""><b>A recited text</b><span>Qur’an or hadith being read out.</span></div><div class=""><b>Unclear</b><span>When you are not sure. That is always better than a guess.</span></div></div>
+<div class="note"><b>Found a mistake after approving?</b>Press <kbd>Take it back</kbd>. The language is unlocked and yours again. If you take back the Arabic, approved translations go back for checking too, because they were made from the old text.</div></div></section>
+<section id="translations" class="band"><div class="wrap"><h2>Translations</h2><p class="lead">Only after the Arabic is approved. Check only a language you know well.</p><ol class="steps"><li><b>Press <kbd>Request English and German drafts</kbd></b><p>A machine drafts both, line by line. It takes under a minute; the page updates by itself.</p><figure><img src="img/en/c-rev-ar-ok.jpg" width="1400" height="425" loading="lazy" alt="The Arabic approved, and the button to request the drafts."></figure></li><li><b>Take a language and correct it against the Arabic</b><p>The Arabic stays above every line. Keep the ruling exactly as strong or weak as the scholar said it: <i>makrūh</i> is not “forbidden”, and <i>lā yanbaghī</i> is not “ḥarām”. Keep the terms of fiqh where the draft kept them.</p><figure><img src="img/en/c-rev-drafts.jpg" width="1400" height="362" loading="lazy" alt="Both translations ready to take; one line with the Arabic above and the English being edited."></figure><figure><img src="img/en/c-rev-en-mine-row.jpg" width="1400" height="397" loading="lazy" alt="Both translations ready to take; one line with the Arabic above and the English being edited."></figure></li><li><b>Hand on, then approve</b><p>The same two steps as for the Arabic.</p></li></ol></div></section>
+<section id="about" class="band"><div class="wrap"><h2>Title and keywords</h2><p class="lead">So the clip can be found. In English, written by a machine from the approved Arabic, then read and corrected by you.</p><ol class="steps"><li><b>Press <kbd>Suggest title, question and keywords</kbd></b><figure><img src="img/en/c-rev-meta-empty.jpg" width="1400" height="247" loading="lazy" alt="The empty description with the suggest button."></figure></li><li><b>Correct it and press <kbd>Save</kbd></b><p>The title names what the clip is about, never a ruling of its own. Keywords are separated by commas. Once saved, the dashboard shows the clip under this title.</p><figure><img src="img/en/c-rev-meta.jpg" width="1400" height="597" loading="lazy" alt="Title, question and keywords filled in, with the save button."></figure></li></ol>
+<h3>When everything is approved</h3><p class="lead">The clip moves to <b>Finished ( )</b> on the dashboard. You can still open it and take a language back.</p><figure><img src="img/en/c-dash-finished.jpg" width="1400" height="184" loading="lazy" alt="When everything is approved"></figure></div></section>
+<section id="rules" class="band"><div class="wrap"><h2>Rules</h2><p class="lead">A fatwa with a wrong word, a wrong scholar or a softened ruling is a real harm. These rules exist for that.</p><div class="rules"><div class="rule"><b>Never add, delete or move a line</b><p>Only change the text inside it. Every line belongs to a second in the recording.</p></div><div class="rule"><b>Press “Take it” before you work</b><p>So everyone sees who is on it, and nobody does the same work twice.</p></div><div class="rule"><b>Not sure? Don’t approve</b><p>Leave it for someone else, or send it back. Choose Unclear rather than guess.</p></div><div class="rule"><b>Keep the ruling as he said it</b><p>Not stronger, not softer, nothing added that he did not say.</p></div><div class="rule"><b>Everything is logged</b><p>Who changed what, with the text before and after. A mistake can always be undone.</p></div><div class="rule"><b>Your login is yours</b><p>Don’t share it, and don’t share the upload link outside the group.</p></div></div></div></section>
+<section id="help" class="band"><div class="wrap"><h2>If something goes wrong</h2><div class="rules"><div class="rule"><b>The upload link says it is not valid</b><p>Ask the admin for the current link.</p></div><div class="rule"><b>Google says you are not allowed in</b><p>Your Gmail address has not been added yet, or you chose another account.</p></div><div class="rule"><b>I can’t type into a line</b><p>The language is someone else’s, or approved. Press “Take it” or “Take it back”.</p></div><div class="rule"><b>The transcription never finishes</b><p>Reload the page after a few minutes. If it is still stuck, tell the admin.</p></div></div><p class="lead more">Anything else: send the admin a screenshot of what you see.</p></div></section>
+</main>
+<footer class="band"><div class="wrap">
+  <p>The screenshots show example data, not a real reviewer or upload.</p>
+  <p><a href="https://duraralulama.com/en/privacy">Privacy</a> · The project is open source: <a href="https://github.com/PSchmitz-Valckenberg/maqati3" dir="ltr">github.com/PSchmitz-Valckenberg/maqati3</a></p>
+</div></footer>
+</body>
+</html>

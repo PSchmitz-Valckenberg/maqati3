@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>دليل المراجِع</title>
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0d1512);--ink:light-dark(#161a18,#e9efec);--soft:light-dark(#55605b,#a7b4ae);
+  --green:light-dark(#047857,#34d399);--deep:light-dark(#064e3b,#06261d);--pale:light-dark(#ecfdf5,#10241d);
+  --line:light-dark(#d7e0dc,#26352f);--warn:light-dark(#fff7e6,#2a2112);--warnline:light-dark(#e8b44c,#8a6a24)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Geeza Pro","Noto Sans Arabic",sans-serif;overflow-x:clip}
+a{color:var(--green)}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1100px;margin-inline:auto}
+header.band{background:var(--deep);color:#f0faf6;padding-bottom:0}
+header h1{font-size:clamp(34px,5vw,50px);line-height:1.05;margin:0 0 14px;font-weight:700}
+header p{max-width:62ch;margin:0 0 10px;color:#cfe9df}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,48px);align-items:end}
+.hero img{display:block;width:100%;height:auto;border-radius:10px 10px 0 0;box-shadow:0 -6px 30px rgba(0,0,0,.35)}
+.jobs{display:grid;gap:12px;margin:22px 0 28px}
+.job{background:rgba(255,255,255,.08);border-radius:10px;padding:14px 16px}
+.job b{display:block;color:#fff;font-size:18px}
+.job span{color:#cfe9df;font-size:15px}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px)}
+nav.toc a{flex:none;text-decoration:none;color:var(--ink);font-size:15px;padding:8px 12px;border-radius:999px;background:var(--pale)}
+nav.toc a:focus-visible{outline:2px solid var(--green)}
+section{border-bottom:1px solid var(--line)}
+h2{font-size:clamp(28px,3.6vw,38px);line-height:1.1;margin:0 0 8px}
+h3{font-size:21px;margin:34px 0 6px}
+.lead{color:var(--soft);max-width:66ch;margin:0 0 8px}
+ol.steps{list-style:none;padding:0;margin:20px 0 0;counter-reset:s;display:grid;gap:26px}
+ol.steps>li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 14px}
+ol.steps>li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--green);color:var(--bg);font-weight:700;display:grid;place-items:center;grid-row:span 3}
+ol.steps p{margin:4px 0 0;max-width:66ch}
+figure{margin:12px 0 0}
+figure img{display:block;width:100%;max-width:820px;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+figure.tall img{max-width:480px}
+figcaption{font-size:14px;color:var(--soft);margin-top:6px;max-width:820px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 6px}
+.flow span{background:var(--pale);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-weight:600;font-size:15px}
+.flow span.on{background:var(--green);color:var(--bg);border-color:var(--green)}
+.flow i{font-style:normal;color:var(--soft)}
+.note{background:var(--warn);border:1px solid var(--warnline);border-radius:10px;padding:14px 16px;margin:20px 0 0;max-width:820px}
+.note b{display:block}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:18px}
+.rule{border:1px solid var(--line);border-radius:10px;padding:16px}
+.rule b{display:block;font-size:18px;margin-bottom:4px}
+.rule p{margin:0;color:var(--soft);font-size:16px}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin:14px 0 0;max-width:820px}
+.roles div{border-inline-start:4px solid var(--line);padding:4px 12px}
+.roles div.main{border-color:var(--green)}
+.roles b{display:block}
+.roles span{color:var(--soft);font-size:15px}
+kbd{font:600 15px system-ui,sans-serif;background:var(--pale);border:1px solid var(--line);border-radius:6px;padding:1px 7px;white-space:nowrap}
+footer{color:var(--soft);font-size:15px}
+footer p{margin:6px 0}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero img{max-width:520px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.langs{margin:0 0 18px;font-size:15px}
+.langs a{color:#cfe9df;text-decoration:none;padding:4px 2px}
+.langs a[aria-current]{color:#fff;font-weight:700;text-decoration:underline}
+.more{margin-top:18px}
+[dir=rtl] body{font-size:18px}
+[dir=rtl] h1,[dir=rtl] h2{line-height:1.3}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <p class="langs"><a href="en.html" lang="en">English</a> · <a href="de.html" lang="de">Deutsch</a> · <a href="ar.html" aria-current="page" lang="ar">العربية</a></p>
+    <div class="hero">
+      <div>
+        <h1>كيف تساعد في الأرشيف</h1>
+        <p>نجمع الأجوبة المسجَّلة لعلمائنا. لكل مقطع تفريغ نصي بالعربية، كل سطر منه مربوط بالثانية التي قيل فيها، وبجانبه ترجمة إنجليزية وألمانية. الآلة تكتب المسودة الأولى، ثم يراجع إنسانٌ كل سطر.</p>
+        <div class="jobs">
+          <div class="job"><b>للجميع: إرسال المقاطع</b><span>يكفي رابط الرفع الخاص. لا حاجة إلى حساب.</span></div>
+          <div class="job"><b>للمراجعين: مراجعة النص</b><span>فقط إن كانت عربيتك تكفي لمتابعة كلام الشيخ. ويلزم بريد Gmail أضافه المشرف.</span></div>
+        </div>
+      </div>
+      <img src="img/ar/c-rev-top.jpg" width="1400" height="1260" alt="صفحة المراجعة: الفيديو في الأعلى، ثم شريط لكل لغة بحالتها وأزرارها.">
+    </div>
+  </div>
+</header>
+<nav class="toc"><div class="wrap"><a href="#send">إرسال المقاطع</a><a href="#signin">الدخول</a><a href="#register">التسجيل والتفريغ</a><a href="#arabic">مراجعة العربية</a><a href="#translations">الترجمات</a><a href="#about">العنوان والكلمات المفتاحية</a><a href="#rules">القواعد</a><a href="#help">إذا حدثت مشكلة</a></div></nav>
+<main>
+<section id="send" class="band"><div class="wrap"><h2>إرسال المقاطع</h2><p class="lead">للجميع. تحتاج فقط إلى رابط الرفع الخاص من المشرف. فضلًا لا تنشر الرابط خارج مجموعتنا.</p><ol class="steps"><li><b>افتح رابط الرفع واكتب <b>اسمك</b></b><p>لنعرف من أرسل الملفات. وتتذكر الصفحة اسمك في المرة القادمة.</p><figure class="tall"><img src="img/ar/01-upload-empty.jpg" width="1400" height="1260" loading="lazy" alt="صفحة الرفع وقد كُتب الاسم، وزر اختيار الملفات."></figure></li><li><b>اضغط <kbd>اختر فيديو أو صوتًا</kbd></b><p>حتى ٢٠ ملفًا دفعة واحدة، من معرض الصور أو من واتساب. مقاطع من مصادر رسمية فقط. وفي البداية بضعة مقاطع قصيرة، لا محاضرات طويلة.</p></li><li><b>انتظر حتى يُفحص كل ملف</b><p>يُقارن كل ملف بما في الأرشيف. <b>جديد — سيُرسل</b> يعني أنه سيُرسل. وإن ظهر عند ملف <b>قد يكون موجودًا في الأرشيف — تحقق من فضلك</b>، فاستمع إلى التسجيل المطابق ثم اضغط <kbd>التسجيل نفسه — لا تُرسله</kbd> أو <kbd>تسجيل آخر — أرسله</kbd>.</p><figure class="tall"><img src="img/ar/02-upload-checked.jpg" width="960" height="1400" loading="lazy" alt="ثلاثة ملفات مفحوصة: اثنان جديدان، وواحد يحتاج تحققًا مع مشغل وزرين."></figure></li><li><b>اضغط <kbd>أرسل</kbd></b><p>إذا ظهر أن الملفات أُرسلت فقد انتهيت. جزاكم الله خيرًا.</p><figure class="tall"><img src="img/ar/04-upload-done.jpg" width="1400" height="1260" loading="lazy" alt="أُرسلت كل الملفات، مع رسالة شكر."></figure></li></ol></div></section>
+<section id="signin" class="band"><div class="wrap"><h2>الدخول مراجِعًا</h2><p class="lead">أرسل بريدك في Gmail إلى المشرف، واذكر اللغات التي تستطيع مراجعتها: العربية، الإنجليزية، الألمانية. لن تتمكن من الدخول إلا بعد إضافتك.</p><ol class="steps"><li><b>افتح <a href="https://duraralulama.com/ar/admin" dir="ltr">duraralulama.com/ar/admin</a> واضغط <kbd>الدخول بحساب Google</kbd></b><p>اختر حسابك في Google. وإن ظهر أنه لا يُسمح لك بالدخول، فبريدك لم يُضف بعد، أو اخترت حسابًا آخر.</p></li><li><b>لوحة التحكم</b><p>في الأعلى <b>في انتظار القرار ( )</b>: المقاطع المرسلة. وتحتها <b>المسجَّلة ( )</b>: المقاطع قيد العمل. وفي الأسفل <b>منتهية ( )</b> و<b>سجل الإجراءات</b> الذي يحفظ من فعل ماذا.</p></li></ol></div></section>
+<section id="register" class="band"><div class="wrap"><h2>التسجيل والتفريغ</h2><p class="lead">هنا يُقرَّر أي المقاطع تستحق وقت المراجعة. شاهد المقطع أولًا.</p><ol class="steps"><li><b>اختر الشيخ واضغط <kbd>سجّل</kbd></b><p>إن لم يكن الشيخ في القائمة فاختر <b>أضف عالمًا…</b>. وإن لم تعرف من المتكلم فاترك المقطع مكانه. وإن لم يكن المقطع مناسبًا فاضغط <kbd>احذف</kbd>.</p><figure><img src="img/ar/11-dash-register.jpg" width="1247" height="1400" loading="lazy" alt="مقطع ينتظر القرار مع المشغل، وقد اختير الشيخ، وزرّا التسجيل والحذف."></figure></li><li><b>اضغط <kbd>تفريغ النص</kbd></b><p>تكتب الآلة النص العربي. يستغرق المقطع القصير نحو دقيقة، وتتحدث الصفحة وحدها.</p><figure><img src="img/ar/c-dash-transcribe.jpg" width="1400" height="398" loading="lazy" alt="مقطع مسجَّل مع زر التفريغ، ثم أثناء التفريغ."></figure><figure><img src="img/ar/c-dash-running.jpg" width="1400" height="333" loading="lazy" alt="مقطع مسجَّل مع زر التفريغ، ثم أثناء التفريغ."></figure></li><li><b>اضغط <kbd>مراجعة</kbd></b><p>عندما يجهز النص العربي يفتح هذا صفحة المراجعة.</p><figure><img src="img/ar/c-dash-ready.jpg" width="1400" height="458" loading="lazy" alt="المقطع يذكر أن مسودة العربية جاهزة، مع زر المراجعة."></figure></li></ol></div></section>
+<section id="arabic" class="band"><div class="wrap"><h2>مراجعة العربية</h2><p class="lead">أهم خطوة. الترجمات تُبنى على النص العربي، فتنتظر حتى يعتمده إنسان. وتمر كل لغة بالمراحل نفسها:</p>
+<div class="flow" aria-label="مراحل اللغة"><span>المسودة جاهزة</span><i aria-hidden="true">←</i><span>قيد العمل</span><i aria-hidden="true">←</i><span>بانتظار المراجعة</span><i aria-hidden="true">←</i><span class="on">معتمدة</span></div>
+<ol class="steps"><li><b>اضغط <kbd>استلام</kbd></b><p>صار اسمك على اللغة، فلا يعمل عليها غيرك في الوقت نفسه. والنقر داخل أي سطر يفعل الشيء نفسه.</p><figure><img src="img/ar/c-rev-ar-draft.jpg" width="1400" height="334" loading="lazy" alt="شريط العربية مع زر الاستلام."></figure></li><li><b>استمع وصحّح سطرًا سطرًا</b><p>اضغط ▶ عند السطر لتشغيله من هناك. صحّح الكلمات وأضف علامات الترقيم حيث تفيد. وعندما تنقر خارج المربع يُحفظ النص ويظهر <b>تم الحفظ</b>.<br>واختر لكل سطر <b>من المتحدث</b>. واترك <b>الثانية صحيحة</b> دون علامة الآن.</p><figure><img src="img/ar/c-rev-ar-mine-row.jpg" width="1400" height="615" loading="lazy" alt="سطران في مربعات التحرير؛ الأول محدد على أنه كلام الشيخ نفسه."></figure></li><li><b>اضغط <kbd>إحالة للمراجعة</kbd></b><p>حين يصح كل سطر.</p><figure><img src="img/ar/c-rev-ar-mine-bar.jpg" width="1400" height="334" loading="lazy" alt="شريط العربية أثناء عملك عليه، مع زر الإحالة."></figure></li><li><b>اضغط <kbd>اعتماد</kbd> أو <kbd>إعادة</kbd></b><p>لا تعتمد إلا إذا كنت متيقنًا. وإن بقي خطأ فأعده، فيمكن استلامه من جديد.</p><figure><img src="img/ar/c-rev-ar-check.jpg" width="1400" height="337" loading="lazy" alt="شريط العربية بانتظار المراجعة، مع زري الاعتماد والإعادة."></figure></li></ol>
+<div class="roles"><div class="main"><b>الشيخ نفسه</b><span>كلامه هو. ولا يُنقل عنه إلا هذا.</span></div><div class=""><b>السائل</b><span>صاحب السؤال.</span></div><div class=""><b>ينقل عن غيره</b><span>يحكي قولًا لغيره، كقول يردّه بعد ذلك.</span></div><div class=""><b>نص مُقرَأ</b><span>قرآن أو حديث يُقرأ.</span></div><div class=""><b>غير واضح</b><span>إذا لم تكن متأكدًا. وهذا خير من التخمين دائمًا.</span></div></div>
+<div class="note"><b>وجدت خطأ بعد الاعتماد؟</b>اضغط <kbd>استرجاع</kbd>. تُفتح اللغة وتصير لك من جديد. وإذا استرجعت العربية رجعت الترجمات المعتمدة إلى المراجعة أيضًا، لأنها بُنيت على النص القديم.</div></div></section>
+<section id="translations" class="band"><div class="wrap"><h2>الترجمات</h2><p class="lead">بعد اعتماد العربية فقط. ولا تراجع إلا لغة تتقنها.</p><ol class="steps"><li><b>اضغط <kbd>طلب مسودات الإنجليزية والألمانية</kbd></b><p>تكتب الآلة مسودة اللغتين سطرًا سطرًا. يستغرق ذلك أقل من دقيقة، وتتحدث الصفحة وحدها.</p><figure><img src="img/ar/c-rev-ar-ok.jpg" width="1400" height="425" loading="lazy" alt="العربية معتمدة، وتحتها زر طلب المسودات."></figure></li><li><b>استلم لغة وصحّحها مقارنةً بالعربية</b><p>يبقى النص العربي فوق كل سطر. احفظ الحكم بالقوة نفسها التي قالها الشيخ، دون تشديد ولا تخفيف: «مكروه» ليس «محرّمًا»، و«لا ينبغي» ليست «حرام». وأبقِ المصطلحات الفقهية حيث أبقتها المسودة.</p><figure><img src="img/ar/c-rev-drafts.jpg" width="1400" height="362" loading="lazy" alt="الترجمتان جاهزتان للاستلام؛ وسطر فيه العربية في الأعلى والترجمة في مربع التحرير."></figure><figure><img src="img/ar/c-rev-en-mine-row.jpg" width="1400" height="397" loading="lazy" alt="الترجمتان جاهزتان للاستلام؛ وسطر فيه العربية في الأعلى والترجمة في مربع التحرير."></figure></li><li><b>أحِلها ثم اعتمدها</b><p>الخطوتان نفساهما كما في العربية.</p></li></ol></div></section>
+<section id="about" class="band"><div class="wrap"><h2>العنوان والكلمات المفتاحية</h2><p class="lead">ليُعثر على المقطع. بالإنجليزية، تكتبها الآلة من النص العربي المعتمد، ثم تقرؤها أنت وتصححها.</p><ol class="steps"><li><b>اضغط <kbd>اقتراح عنوان وسؤال وكلمات مفتاحية</kbd></b><figure><img src="img/ar/c-rev-meta-empty.jpg" width="1400" height="247" loading="lazy" alt="الوصف فارغ، مع زر الاقتراح."></figure></li><li><b>صحّحه واضغط <kbd>حفظ</kbd></b><p>العنوان يذكر موضوع المقطع، ولا يذكر حكمًا من عنده أبدًا. وتُفصل الكلمات المفتاحية بفواصل. وبعد الحفظ يظهر المقطع بهذا العنوان في لوحة التحكم.</p><figure><img src="img/ar/c-rev-meta.jpg" width="1400" height="597" loading="lazy" alt="العنوان والسؤال والكلمات المفتاحية مكتوبة، مع زر الحفظ."></figure></li></ol>
+<h3>عندما يُعتمد كل شيء</h3><p class="lead">ينتقل المقطع إلى <b>منتهية ( )</b> في لوحة التحكم. ويمكنك فتحه بعد ذلك واسترجاع أي لغة.</p><figure><img src="img/ar/c-dash-finished.jpg" width="1400" height="184" loading="lazy" alt="عندما يُعتمد كل شيء"></figure></div></section>
+<section id="rules" class="band"><div class="wrap"><h2>القواعد</h2><p class="lead">فتوى فيها كلمة خاطئة، أو نُسبت إلى غير قائلها، أو خُفّف حكمها، ضررٌ حقيقي. ولذلك وُضعت هذه القواعد.</p><div class="rules"><div class="rule"><b>لا تُضف سطرًا ولا تحذفه ولا تنقله</b><p>غيّر النص داخله فقط. فكل سطر مرتبط بثانية في التسجيل.</p></div><div class="rule"><b>اضغط «استلام» قبل أن تعمل</b><p>ليرى الجميع من يعمل عليها، ولا يتكرر العمل نفسه.</p></div><div class="rule"><b>لست متأكدًا؟ فلا تعتمد</b><p>اتركه لغيرك أو أعده. واختر «غير واضح» بدل التخمين.</p></div><div class="rule"><b>احفظ الحكم كما قاله</b><p>دون تشديد ولا تخفيف، ولا تُضف شيئًا لم يقله.</p></div><div class="rule"><b>كل شيء مسجَّل</b><p>من غيّر ماذا، مع النص قبل التغيير وبعده. فيمكن دائمًا إصلاح الخطأ.</p></div><div class="rule"><b>حسابك لك وحدك</b><p>لا تشاركه، ولا تنشر رابط الرفع خارج المجموعة.</p></div></div></div></section>
+<section id="help" class="band"><div class="wrap"><h2>إذا حدثت مشكلة</h2><div class="rules"><div class="rule"><b>رابط الرفع يقول إنه غير صالح</b><p>اطلب من المشرف الرابط الحالي.</p></div><div class="rule"><b>Google يقول إنه لا يُسمح لي بالدخول</b><p>لم يُضف بريدك بعد، أو اخترت حسابًا آخر.</p></div><div class="rule"><b>لا أستطيع الكتابة في سطر</b><p>اللغة عند غيرك أو معتمدة. اضغط «استلام» أو «استرجاع».</p></div><div class="rule"><b>التفريغ لا ينتهي</b><p>أعد تحميل الصفحة بعد دقائق. وإن بقي عالقًا فأخبر المشرف.</p></div></div><p class="lead more">وأي شيء آخر: أرسل إلى المشرف صورة لما تراه.</p></div></section>
+</main>
+<footer class="band"><div class="wrap">
+  <p>الصور تعرض بيانات مثال، لا مراجعًا حقيقيًا ولا رفعًا حقيقيًا.</p>
+  <p><a href="https://duraralulama.com/ar/privacy">الخصوصية</a> · المشروع مفتوح المصدر: <a href="https://github.com/PSchmitz-Valckenberg/maqati3" dir="ltr">github.com/PSchmitz-Valckenberg/maqati3</a></p>
+</div></footer>
+</body>
+</html>
